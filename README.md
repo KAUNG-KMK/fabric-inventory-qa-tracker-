@@ -16,9 +16,6 @@ This project rebuilds that workflow in Excel: a representative sample dataset (n
 | File | Description |
 |---|---|
 | `Fabric_Inventory_QA_Tracker.xlsx` | The full interactive workbook — open in Excel to see the live formulas, conditional formatting, and charts. |
-| `data/inventory_log.csv` | Flat export of the Inventory Log tab. |
-| `data/quality_grading.csv` | Flat export of the Quality Grading tab. |
-| `data/qc_specifications.csv` | Flat export of the QC Specifications tab. |
 
 ## Tech / skills demonstrated
 
